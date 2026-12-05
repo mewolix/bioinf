@@ -1,0 +1,9 @@
+#Последовательность:
+MARVGPGRAGVSCQGRGRGRGGSGQRRPPTWEISDSDAEDSAGSEAAARARDPAGERRAAAEALRLLRPEQVLKRLAVCVDTAILEDAGADVLMEALEAL
+
+#Инструменты фолдинга:
+AlphaFold2
+OmegaFold
+
+#Инструмент парного выравнивания:
+TMAlign
